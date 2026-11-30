@@ -1,17 +1,27 @@
 import type { NextConfig } from "next";
 
+const scriptSources = [
+  "'self'",
+  "'unsafe-inline'",
+  "https://app.rybbit.io",
+  ...(process.env.NODE_ENV === "development" ? ["'unsafe-eval'"] : []),
+];
+
 const contentSecurityPolicy = [
   "default-src 'self'",
   "base-uri 'self'",
   "object-src 'none'",
   "frame-ancestors 'none'",
   "form-action 'self'",
-  "img-src 'self' data: blob: https:",
-  "font-src 'self' data: https:",
-  "style-src 'self' 'unsafe-inline' https:",
-  "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://app.rybbit.io",
-  "connect-src 'self' https: https://app.rybbit.io",
-  "frame-src 'self' https:",
+  "img-src 'self' data: blob: https://m.media-amazon.com https://images.unsplash.com",
+  "font-src 'self' data:",
+  "style-src 'self' 'unsafe-inline'",
+  `script-src ${scriptSources.join(" ")}`,
+  "script-src-attr 'none'",
+  "connect-src 'self' https://app.rybbit.io",
+  "frame-src 'none'",
+  "worker-src 'self' blob:",
+  "manifest-src 'self'",
   "upgrade-insecure-requests",
 ].join("; ");
 

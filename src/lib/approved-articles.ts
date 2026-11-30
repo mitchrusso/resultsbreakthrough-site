@@ -21090,7 +21090,7 @@ export const approvedResourceArticles: ResourceArticle[] = [
   },
   {
     "title": "Weekly Experiment Review: Use Evidence Before Changing the Plan",
-    "seoTitle": "Weekly Experiment Review: Use Evidence Before Changing the",
+    "seoTitle": "Weekly Experiment Review: Test Before Changing the Plan",
     "slug": "weekly-experiment-review-use-evidence-before-changing-the-plan",
     "publishDate": "2026-11-25",
     "publishAt": "2026-11-25T09:00:00-05:00",
@@ -21405,7 +21405,7 @@ export const approvedResourceArticles: ResourceArticle[] = [
   },
   {
     "title": "Weekly Experiment Review: Use Evidence Before Changing the Plan (Nov 2026)",
-    "seoTitle": "Weekly Experiment Review: Use Evidence Before Changing the",
+    "seoTitle": "November Experiment Review: Evidence-First Planning",
     "slug": "weekly-experiment-review-use-evidence-before-changing-the-plan-nov-2026",
     "publishDate": "2026-11-26",
     "publishAt": "2026-11-26T09:00:00-05:00",
@@ -22035,7 +22035,7 @@ export const approvedResourceArticles: ResourceArticle[] = [
   },
   {
     "title": "Weekly Experiment Review: Use Evidence Before Changing the Plan (2026-11-30)",
-    "seoTitle": "Weekly Experiment Review: Use Evidence Before Changing the",
+    "seoTitle": "Nov 30 Experiment Review: Check Evidence Before Changes",
     "slug": "weekly-experiment-review-use-evidence-before-changing-the-plan-2026-11-30",
     "publishDate": "2026-11-30",
     "publishAt": "2026-11-30T09:00:00-05:00",
@@ -22350,7 +22350,7 @@ export const approvedResourceArticles: ResourceArticle[] = [
   },
   {
     "title": "Weekly Experiment Review: Use Evidence Before Changing the Plan (2026-12-01)",
-    "seoTitle": "Weekly Experiment Review: Use Evidence Before Changing the",
+    "seoTitle": "Dec 1 Experiment Review: Change One Variable at a Time",
     "slug": "weekly-experiment-review-use-evidence-before-changing-the-plan-2026-12-01",
     "publishDate": "2026-12-01",
     "publishAt": "2026-12-01T09:00:00-05:00",

@@ -14,6 +14,15 @@ const MAX_MESSAGE_LENGTH = 3000;
 const MAX_URLS = 3;
 const rateLimitStore = new Map<string, { count: number; resetAt: number }>();
 
+function isAllowedOrigin(request: Request) {
+  const origin = request.headers.get("origin");
+  if (!origin) return true;
+
+  const requestOrigin = new URL(request.url).origin;
+  const configuredOrigin = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "");
+  return origin === requestOrigin || origin === configuredOrigin;
+}
+
 function clean(value: FormDataEntryValue | null) {
   return typeof value === "string" ? value.trim() : "";
 }
@@ -55,6 +64,10 @@ function isValidEmail(value: string) {
 }
 
 export async function POST(request: Request) {
+  if (!isAllowedOrigin(request)) {
+    return NextResponse.json({ error: "Cross-origin requests are not allowed." }, { status: 403 });
+  }
+
   const formData = await request.formData();
   const honey = clean(formData.get("_honey"));
 
