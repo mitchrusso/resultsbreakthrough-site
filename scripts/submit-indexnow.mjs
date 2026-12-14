@@ -1,7 +1,18 @@
 const siteUrl = "https://resultsbreakthrough.com";
-const key = "8e2d5c9a4f7b4016a93d0e8c5b12f674";
+
+function getIndexNowKey() {
+  const key = process.env.INDEXNOW_KEY?.trim();
+  if (!key) {
+    throw new Error("INDEXNOW_KEY is required to submit URLs to IndexNow");
+  }
+  if (!/^[A-Za-z0-9-]{8,128}$/.test(key)) {
+    throw new Error("INDEXNOW_KEY must be 8-128 letters, numbers, or hyphens");
+  }
+  return key;
+}
 
 async function main() {
+  const key = getIndexNowKey();
   const sitemapUrl = `${siteUrl}/sitemap.xml`;
   const sitemap = await fetch(sitemapUrl).then((response) => {
     if (!response.ok) throw new Error(`Could not fetch ${sitemapUrl}: ${response.status}`);
