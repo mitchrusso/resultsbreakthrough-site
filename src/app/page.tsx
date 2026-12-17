@@ -120,7 +120,7 @@ export default function Home() {
             <span className="text-lg font-black tracking-tight">ResultsBreakthrough</span>
           </a>
           <nav className="hidden items-center gap-6 text-sm font-bold text-[#53605c] lg:flex" aria-label="Primary navigation">
-            {navItems.map((item) => <a key={item.href} href={item.href} className="hover:text-[#256f63]">{item.label}</a>)}
+            {navItems.map((item) => <Link key={item.href} href={item.href} className="hover:text-[#256f63]">{item.label}</Link>)}
           </nav>
           <a href="#reviews" className="hidden min-h-11 items-center gap-2 rounded-md bg-[#172427] px-4 py-2 text-sm font-black text-white hover:bg-[#2d3e42] sm:inline-flex">
             <ShoppingBag className="h-4 w-4" aria-hidden /> Shop Tool Picks
@@ -132,7 +132,7 @@ export default function Home() {
         {menuOpen && (
           <div className="border-t border-[#d9ddd4] bg-[#fbfcf8] px-5 py-4 lg:hidden">
             <nav className="grid gap-2 text-base font-black" aria-label="Mobile navigation">
-              {navItems.map((item) => <a key={item.href} href={item.href} onClick={() => setMenuOpen(false)} className="rounded-md border border-[#d9ddd4] bg-white px-4 py-3">{item.label}</a>)}
+              {navItems.map((item) => <Link key={item.href} href={item.href} onClick={() => setMenuOpen(false)} className="rounded-md border border-[#d9ddd4] bg-white px-4 py-3">{item.label}</Link>)}
             </nav>
           </div>
         )}
