@@ -22662,5 +22662,203 @@ export const approvedResourceArticles: ResourceArticle[] = [
       "editorial-c0a19ac0112123"
     ],
     "takeaway": "The difficult part of weekly experiment review: use evidence before changing the plan (2026-12-01) is rarely knowing that action is required. It is deciding what to verify first, what to test, and what evidence is strong enough to continue. A useful productivity system converts an important result into a small observable behavior that survives a normal week."
+  },
+  {
+    "title": "Constraint Check: Find the One Bottleneck That Limits Your Week",
+    "seoTitle": "Constraint Check: Find the Bottleneck in Your Week",
+    "slug": "constraint-check-find-the-bottleneck",
+    "publishDate": "2026-12-22",
+    "publishAt": "2026-12-22T09:00:00-05:00",
+    "category": "Productivity",
+    "image": "/images/constraint-check-find-the-bottleneck-original.svg",
+    "imageAlt": "Flow diagram of work units queuing behind a single narrow bottleneck step, with one labeled improvement at that step.",
+    "excerpt": "A stalled project usually waits at one step. Learn to find the constraint, prove it with counts, and make one change that actually moves the week.",
+    "keywords": [
+      "constraint check"
+    ],
+    "sections": [
+      {
+        "heading": "Start here",
+        "body": [
+          {
+            "text": "Most stalled projects are not blocked everywhere. They are blocked at one point that everything else waits behind. The constraint — the single slowest or scarcest step — sets the pace for the whole week, and improving anything that is not the constraint rarely changes the result. This worked example shows how to locate your constraint, prove it with evidence, and take one corrective action.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "At a glance: how to tell a real constraint from a busy annoyance",
+        "body": [
+          {
+            "text": "Use the row that matches what you are seeing. Only the first column is a true constraint worth your week's attention.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Start by naming the goal and the unit of work",
+        "body": [
+          {
+            "text": "Improvement only makes sense against a goal. Write the goal as a measurable finish — for example, \"ship the client report on the first business day\" or \"clear the support backlog to under one day.\" Then name the unit of work that flows toward that goal: one report, one ticket, one decision. A constraint is the step where those units pile up or wait longest.",
+            "sourceIds": []
+          },
+          {
+            "text": "Without a unit of work, \"slow\" becomes a feeling. With a unit, you can count. Counting is what separates a constraint from a merely irritating delay.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Map the flow as it actually runs",
+        "body": [
+          {
+            "text": "Walk the work from request to done and list every handoff. Keep it short — six to ten steps is enough. For each step, note two things: how long a unit waits before that step starts, and how long the step itself takes. The step with the longest wait is your likely constraint, because everything upstream has already finished and is now sitting still.",
+            "sourceIds": []
+          },
+          {
+            "text": "A simple review cadence helps here: measure once, form one hypothesis, make one change, and measure again next week. That loop keeps a single experiment honest instead of changing five things at once and learning nothing, an approach consistent with evidence-based improvement guidance such as the U.S. Department of Education's resources on using data to drive decisions Using data to improve outcomes.",
+            "sourceIds": [
+              "editorial-07f374ee64fff1"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Confirm the constraint with the five-whys discipline",
+        "body": [
+          {
+            "text": "Once you have a candidate step, ask why the work waits there five times, and stop when the answer changes from a symptom to a cause. \"Reports wait because the reviewer is out\" leads to \"the reviewer is out because we batch reviews to Fridays.\" Now the constraint is a scheduling choice, and schedule is something you can change this week. A cause you can act on beats a villain you can blame.",
+            "sourceIds": []
+          },
+          {
+            "text": "Write the answer in one sentence: \"Units wait at ___ because ___.\" If you cannot finish that sentence with a specific, changeable cause, you have not found the constraint yet — keep the honest \"I don't know\" and add a measurement instead of guessing.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Relieve the constraint before you optimize anywhere else",
+        "body": [
+          {
+            "text": "The classic theory-of-constraints move is to exploit and relieve the constraint first. In practical terms:",
+            "sourceIds": []
+          },
+          {
+            "text": "1. Protect the constraint's time. If the reviewer is the constraint, do not let that hour be consumed by meetings. 2. Feed it ready work. Ensure a queue of only good, complete inputs sits ahead of it — no partially finished items. 3. Do not start more downstream work than the constraint can absorb. Extra work-in-progress compounds delay, a pattern popularized for knowledge work by the books of Goldratt and adapted in common productivity guidance.",
+            "sourceIds": []
+          },
+          {
+            "text": "Anything you improve away from the constraint is a mirage: the project still finishes at the same time because the constraint still sets the pace.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Run one controlled change and read the result",
+        "body": [
+          {
+            "text": "Change exactly one thing at the constraint. If the queue is the problem, add capacity there or shrink the batch. If readiness is the problem, add a short pre-check before the work reaches the bottleneck. If the constraint moved after your change, that is progress, not failure — the new longest wait is the new constraint, and you now know where to look next week.",
+            "sourceIds": []
+          },
+          {
+            "text": "Keep a one-line log per change: what you changed, when, what you expected, and what you measured. A log like this turns a week of activity into a small set of tested decisions and prevents the same idea being \"tried\" three times.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Where the constraint usually hides in knowledge work",
+        "body": [
+          {
+            "text": "In office and solo work, the constraint is rarely a machine. It is more often one of four things, and each has a different remedy:",
+            "sourceIds": []
+          },
+          {
+            "text": "- A single decision-maker who is the only person allowed to approve. The remedy is to delegate a bounded approval range, not to add more approvals. - A shared resource everyone draws on — a designer, a budget, a compliance review. The remedy is to schedule that resource deliberately and protect it. - An unready input. The remedy is a short readiness checklist before the work enters the queue. - A policy or rule that forces batching. The remedy is to test whether the rule can be relaxed for a bounded trial.",
+            "sourceIds": []
+          },
+          {
+            "text": "Naming which of these you have points straight at the action. A capacity problem, an input problem, and a policy problem look identical from the outside — everything waits — but they respond to completely different changes.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Avoid the traps that waste a week",
+        "body": [
+          {
+            "text": "Three traps reliably waste effort when you are looking for a constraint. First, treating the loudest complaint as the constraint; the person who complains most is not always where the work waits. Second, optimizing a step that already has spare capacity, which feels productive and changes nothing. Third, changing several things at once, which makes the result impossible to read. Keep one change per week and your evidence stays clean.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "A practical next step",
+        "body": [
+          {
+            "text": "This week, do only this: choose one unit of work, count the queue at each step for five days, and write two sentences — the observed constraint and the most likely cause. Then make one change at that step and log what happens. If you want a reusable format, pair this with a decision log so the reasoning survives past the week. The goal is not a perfect model; it is a defensible next step aimed at the one place that actually moves the outcome.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Sources",
+        "body": [
+          {
+            "text": "- U.S. Department of Education: using data to improve outcomes - Project Management Institute: portfolio and program management resources",
+            "sourceIds": [
+              "editorial-07f374ee64fff1",
+              "editorial-a0738f93d333c9"
+            ]
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "At a glance: how to tell a real constraint from a busy annoyance",
+      "columns": [
+        "What you observe",
+        "Likely a constraint?",
+        "Test",
+        "First move"
+      ],
+      "rows": [
+        [
+          "One step always has a queue behind it",
+          "Yes",
+          "Count items waiting at that step",
+          "Relieve or feed that step first"
+        ],
+        [
+          "Everything feels slow and heavy",
+          "Not yet",
+          "Measure each step's throughput",
+          "Find the one with the longest wait"
+        ],
+        [
+          "A person is always \"the problem\"",
+          "Maybe",
+          "Check whether the work arrives unready",
+          "Fix the input before changing the person"
+        ],
+        [
+          "You are busy on urgent tasks",
+          "No",
+          "Ask what finishes when you do them",
+          "Protect the constraint's time instead"
+        ],
+        [
+          "A tool is slow once a week",
+          "Rarely",
+          "Time the delay against the goal",
+          "Ignore unless it gates the constraint"
+        ]
+      ]
+    },
+    "sourceIds": [
+      "editorial-07f374ee64fff1",
+      "editorial-a0738f93d333c9"
+    ],
+    "takeaway": "Most stalled projects are not blocked everywhere. They are blocked at one point that everything else waits behind. The constraint — the single slowest or scarcest step — sets the pace for the whole week, and improving anything that is not the constraint rarely changes the result. This worked example shows how to locate your constraint, prove it with evidence, and take one corrective action."
   }
 ];
