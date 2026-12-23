@@ -22860,5 +22860,372 @@ export const approvedResourceArticles: ResourceArticle[] = [
       "editorial-a0738f93d333c9"
     ],
     "takeaway": "Most stalled projects are not blocked everywhere. They are blocked at one point that everything else waits behind. The constraint — the single slowest or scarcest step — sets the pace for the whole week, and improving anything that is not the constraint rarely changes the result. This worked example shows how to locate your constraint, prove it with evidence, and take one corrective action."
+  },
+  {
+    "title": "The Weekly Reset: Turn Scattered Notes Into One Next Action",
+    "seoTitle": "Weekly Reset: Scattered Notes to One Next Action",
+    "slug": "weekly-reset-turn-scattered-notes-into-one-next-action",
+    "publishDate": "2026-12-23",
+    "publishAt": "2026-12-23T09:00:00-05:00",
+    "category": "Productivity",
+    "image": "/images/weekly-reset-turn-scattered-notes-into-one-next-action-original.svg",
+    "imageAlt": "Diagram of a weekly reset in four steps, collect, cull, connect, and commit, ending in one scheduled next action.",
+    "excerpt": "A 25-minute weekly reset that turns scattered notes into one clear next action, with a worksheet and a simple rule for deciding what to keep and what to drop.",
+    "keywords": [
+      "weekly reset"
+    ],
+    "sections": [
+      {
+        "heading": "Start here",
+        "body": [
+          {
+            "text": "Most people do not need more productivity advice. They need a way to close the loop on the week that just ended so the next one starts clean. The failure mode is familiar: notes spread across a notebook, a phone, a whiteboard, and three apps, none of which anyone reads again. This is a practical weekly reset that takes about 25 minutes and ends with a single next action instead of a longer list.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "At a glance: the four moves of a reset",
+        "body": [
+          {
+            "text": "The reset has a fixed shape, and the order matters more than any tool. Read the map, then follow the steps.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Why scattered notes quietly cost you the week",
+        "body": [
+          {
+            "text": "A note is only useful if you can find it when a decision depends on it. When the same thought exists in four places, you stop trusting all of them, and you start re-deciding things you already decided. That re-deciding is the hidden tax. It shows up as a meeting that revisits last week's conclusion, a plan that quietly changes, or a task that gets done twice.",
+            "sourceIds": []
+          },
+          {
+            "text": "The reset solves that by forcing a single collection point each week. You are not trying to build a perfect system. You are closing the week so it stops leaking into the next one.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Step one: collect without organizing",
+        "body": [
+          {
+            "text": "Set a timer for eight minutes and pull everything into one screen or one page. Open the notebook, the phone notes, the sticky notes on the monitor, the whiteboard photo, the three app inboxes. Do not sort yet. Speed is the point, because sorting during collection is what makes people quit.",
+            "sourceIds": []
+          },
+          {
+            "text": "If a thought is only in your head, type one line for it now. The goal is to make the week finite and visible, so the rest of the reset has something real to work on.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Step two: cull with one question",
+        "body": [
+          {
+            "text": "Now ask one question of every item: does this still change a decision I have to make? If the answer is no, it is drop or archive. Three destinations are enough.",
+            "sourceIds": []
+          },
+          {
+            "text": "- Do now: it changes a decision this week. - Keep: it informs something later, and it belongs to a project. - Drop: it is done, dead, or was never mine to begin with.",
+            "sourceIds": []
+          },
+          {
+            "text": "Be aggressive with drop. A note you will never act on is not a memory, it is clutter that makes the useful notes harder to see. If you are unsure, ask whether you would pay a dollar to keep it searchable. Most of the time you would not.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Step three: connect each keep to a home",
+        "body": [
+          {
+            "text": "Every item that survives should point at a project, a person, or an outcome. A note with no home is the thing that reappears next week and wastes another eight minutes. Two moves do most of the work here.",
+            "sourceIds": []
+          },
+          {
+            "text": "First, put the note where the work happens, not where it was captured. A note about a client belongs with that client, not in a general inbox. Second, if a note implies a project that does not exist yet, either create the project or drop the note. Half-created projects are a special kind of clutter.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Step four: commit to one next action",
+        "body": [
+          {
+            "text": "This is where the reset earns its name. From everything that survived, choose one action that moves the most important outcome forward, make it concrete, and put it on the calendar with a time. Not a category, not a someday, an action with a verb and a date.",
+            "sourceIds": []
+          },
+          {
+            "text": "Use a short worksheet to pressure-test the choice: what would change if this action were done, what is the smallest version of it, and what would tell you it worked. One committed action beats ten open loops, because it is the only one that produces information.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "A worked example in 25 minutes",
+        "body": [
+          {
+            "text": "Suppose your notes include a half-finished proposal, a reminder to follow up with a former client, a book recommendation, and a vague worry that a project is slipping. Collect all four. Cull: drop the book recommendation, keep the proposal and the follow-up, and turn the vague worry into a real question. Connect the proposal to its project and the follow-up to the client record. Commit: the next action is to send the follow-up email at 9 a.m. Tuesday, because it unblocks a decision that has been waiting a week.",
+            "sourceIds": []
+          },
+          {
+            "text": "That is the whole reset. The output is smaller than the input, which is how you know it worked.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "What to do in the next 20 minutes",
+        "body": [
+          {
+            "text": "Open your notes now and set a timer for 25 minutes. Collect everything onto one page, mark each item as do, keep, or drop, give each keep a home, and commit one next action to the calendar. Then close the notes and do something else. The point is not a tidy archive; it is a week that starts with one clear move instead of a pile of maybes.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Three traps that break the reset",
+        "body": [
+          {
+            "text": "The reset fails for predictable reasons, and naming them makes it stick. The first trap is collecting without a stop. If the eight-minute collect turns into forty minutes of tidying, you have turned a reset into a project and you will skip it next week. Use a timer and stop when it rings, even with items unprocessed.",
+            "sourceIds": []
+          },
+          {
+            "text": "The second trap is keeping notes that belong to someone else. A note that captures another person's request is not a task until you decide whether you own it. If it is theirs, send it to them and drop your copy; if it is yours, put it where the work lives. Carrying other people's undone work is a common reason a week feels heavy without producing anything.",
+            "sourceIds": []
+          },
+          {
+            "text": "The third trap is committing to a next action you cannot start. A vague action like work on the proposal is not a commitment, it is a wish. The commitment that survives is small and specific: draft the first two paragraphs, send one email, book one call. Specificity is what makes the next day start with motion instead of a fresh round of deciding.",
+            "sourceIds": []
+          },
+          {
+            "text": "Finally, protect the reset by treating it as the last task of the week rather than the first task of the next one. Done on Friday afternoon or Sunday evening, it clears the decks so Monday begins with the committed action instead of a pile of maybes. The habit is worth more than any tool: twenty-five minutes, once a week, ends with one scheduled move, and that is what a working system actually looks like.",
+            "sourceIds": []
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "At a glance: the four moves of a reset",
+      "columns": [
+        "Move",
+        "Time",
+        "What you actually do",
+        "Finish when"
+      ],
+      "rows": [
+        [
+          "Collect",
+          "8 min",
+          "Gather every note into one place",
+          "Nothing is still only in your head"
+        ],
+        [
+          "Cull",
+          "6 min",
+          "Delete or archive what is done or dead",
+          "Each note is keep, do, or drop"
+        ],
+        [
+          "Connect",
+          "6 min",
+          "Link each keep to a project or outcome",
+          "Every keep has a home"
+        ],
+        [
+          "Commit",
+          "5 min",
+          "Choose one next action and schedule it",
+          "It has a date and a time"
+        ]
+      ]
+    },
+    "sourceIds": [],
+    "takeaway": "Most people do not need more productivity advice. They need a way to close the loop on the week that just ended so the next one starts clean. The failure mode is familiar: notes spread across a notebook, a phone, a whiteboard, and three apps, none of which anyone reads again. This is a practical weekly reset that takes about 25 minutes and ends with a single next action instead of a longer list."
+  },
+  {
+    "title": "Habit Stacking vs. Time Blocking: Where the Work Actually Fits",
+    "seoTitle": "Habit Stacking vs Time Blocking: What to Use",
+    "slug": "habit-stacking-vs-time-blocking-where-work-fits",
+    "publishDate": "2026-12-23",
+    "publishAt": "2026-12-23T09:00:00-05:00",
+    "category": "Productivity",
+    "image": "/images/habit-stacking-vs-time-blocking-where-work-fits-original.svg",
+    "imageAlt": "Decision diagram comparing habit stacking and time blocking by task length and frequency, with a bar chart of best-fit uses.",
+    "excerpt": "Habit stacking builds repetition; time blocking protects attention. Learn which to use for what, and how to combine them so the work actually gets done.",
+    "keywords": [
+      "habit stacking vs time blocking"
+    ],
+    "sections": [
+      {
+        "heading": "Start here",
+        "body": [
+          {
+            "text": "Two popular methods promise to help you get more done: habit stacking, which attaches a new behavior to an existing routine, and time blocking, which reserves calendar space for focused work. They are often presented as rivals, but they solve different problems. Habit stacking builds repetition for small behaviors; time blocking protects attention for work that needs depth. Choosing the wrong one for the wrong task is why so many systems fail after a week. This guide shows where each belongs and how to combine them.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "At a glance: pick the tool for the task",
+        "body": [
+          {
+            "text": "Read this map first, then work the sections below.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "What habit stacking actually does",
+        "body": [
+          {
+            "text": "Habit stacking uses an existing habit as the cue for a new one: after I pour my morning coffee, I write one sentence in the project log. The strength of the method is that it borrows the reliability of something you already do, so you do not have to remember to start. It works best for small, repeatable behaviors that take minutes, not hours, because its power comes from frequency.",
+            "sourceIds": []
+          },
+          {
+            "text": "The weakness is scale. Habit stacking is poor at protecting long stretches of attention, because it does not reserve time; it piggybacks. If a task needs an hour of focus, a stack will not protect it from the rest of the day. That is the problem time blocking was invented to solve.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "What time blocking actually does",
+        "body": [
+          {
+            "text": "Time blocking reserves a specific window on the calendar for a specific kind of work. Its strength is that it makes attention finite and visible, so the work gets a home instead of being squeezed into whatever is left after meetings. It is the right tool for deep, complex, or creative tasks that need unbroken time and a clear start and stop.",
+            "sourceIds": []
+          },
+          {
+            "text": "The weakness is that a block is only as good as its protection. A one-hour block for two hours of work sets you up to fail, and an unprotected block gets overrun by everything else. Time blocking also assumes you know, in advance, what the block is for. If you do not, the block becomes a vague promise rather than a plan.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Matching the method to the work",
+        "body": [
+          {
+            "text": "The decision rule is simple once you name the task. Ask two questions: how long does the work need, and how often does it recur. Work that is short and frequent is a habit-stacking candidate; work that is long and less frequent is a time-blocking candidate. A daily two-minute review stacks; a weekly two-hour planning session blocks. Most people fail by trying to stack work that needs a block, or by blocking work that should be a tiny, daily habit.",
+            "sourceIds": []
+          },
+          {
+            "text": "A quick worksheet at the start of the week helps you sort the tasks before you decide the tool, so you are not choosing a method in the moment.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Combining the two for a new routine",
+        "body": [
+          {
+            "text": "The most durable way to build a new way of working is to combine them. Block time at the start to establish the behavior, then convert it into a stack once it is reliable. For example, block a protected hour for the first three weeks of a new writing routine. Once it feels automatic, drop the block and anchor it to an existing cue, such as after you clear your inbox. The block does the heavy lifting of building the pattern; the stack does the light work of keeping it once it exists.",
+            "sourceIds": []
+          },
+          {
+            "text": "This is why the scaffolding matters. A new routine needs protection while it is fragile, and a stack while it is routine. Using only one tool leaves you either unprotected or over-managed.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Common mistakes in both methods",
+        "body": [
+          {
+            "text": "Three mistakes show up again and again. The first is stacking too many behaviors at once: three new stacks on one anchor habit collapse together. Add one at a time. The second is blocking time without protecting it, so the block becomes a suggestion. Treat a block like a meeting with yourself and defend it. The third is treating a stack as a block: expecting a two-minute habit to absorb an hour of deep work, then feeling like a failure when it does not. The method is not the problem; the mismatch is.",
+            "sourceIds": []
+          },
+          {
+            "text": "A fourth mistake is never dropping the scaffolding. Once a routine is stable, the extra structure becomes overhead. Let the stack carry it, and free the calendar block for work that still needs protection.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "What to do in the next week",
+        "body": [
+          {
+            "text": "Pick one task that matters. If it is short and daily, design one stack and attach it to a reliable existing habit for seven days. If it is long and complex, block a protected window twice this week and defend it. Then review: did the method fit the task, or did you force a tool into the wrong job. Adjust the method to the work, not the work to the method, and keep the one small commitment you can actually complete.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "How to start a stack without it collapsing",
+        "body": [
+          {
+            "text": "The most common reason a stack fails is that it is built on an anchor that is not actually reliable. If the cue habit happens at different times or is easily skipped, the new behavior attached to it will be skipped too. Choose an anchor that already happens most days without effort: pouring a morning drink, closing the laptop, brushing teeth. Then attach one small behavior, not three. Write it as a single sentence in the form after I do X, I will do Y, and keep Y small enough to finish in a couple of minutes. Once it survives a week, add the next one. A stack that holds is worth more than a plan with five behaviors that collapse together.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "How to protect a block from real life",
+        "body": [
+          {
+            "text": "A time block is only as strong as its defenses. Put the block on the calendar with a name that states the work, treat it as a meeting with yourself, and turn off notifications for the duration. If a meeting must move, move the block rather than cancelling it, so the work keeps its place. Keep the block realistic: a focused hour beats a hopeful three, and a block you can keep builds trust with yourself. When a block keeps getting broken, do not conclude that time blocking does not work; conclude that the block is too long, too vague, or unprotected, and fix that specific problem before abandoning the method.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Sources",
+        "body": [
+          {
+            "text": "- U.S. Small Business Administration, managing your time and business - CDC guidance on healthy routines",
+            "sourceIds": [
+              "editorial-3e2a8d9350c3db",
+              "editorial-0ad92b04c3d40b"
+            ]
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "At a glance: pick the tool for the task",
+      "columns": [
+        "Task type",
+        "Better fit",
+        "Why",
+        "Watch out when"
+      ],
+      "rows": [
+        [
+          "Small daily behavior",
+          "Habit stacking",
+          "It thrives on repetition and a cue",
+          "The anchor habit is irregular"
+        ],
+        [
+          "Deep, focused work",
+          "Time blocking",
+          "It protects a stretch of attention",
+          "The block is too short to matter"
+        ],
+        [
+          "Two-minute maintenance",
+          "Habit stacking",
+          "It hides inside an existing routine",
+          "You stack too many at once"
+        ],
+        [
+          "Creative or complex projects",
+          "Time blocking",
+          "It needs unbroken time",
+          "Interruptions eat the block"
+        ],
+        [
+          "Building a new routine",
+          "Combine both",
+          "Block the start, then anchor it",
+          "You never drop the scaffolding"
+        ]
+      ]
+    },
+    "sourceIds": [
+      "editorial-3e2a8d9350c3db",
+      "editorial-0ad92b04c3d40b"
+    ],
+    "takeaway": "Two popular methods promise to help you get more done: habit stacking, which attaches a new behavior to an existing routine, and time blocking, which reserves calendar space for focused work. They are often presented as rivals, but they solve different problems. Habit stacking builds repetition for small behaviors; time blocking protects attention for work that needs depth. Choosing the wrong one for the wrong task is why so many systems fail after a week. This guide shows where each belongs and how to combine them."
   }
 ];
