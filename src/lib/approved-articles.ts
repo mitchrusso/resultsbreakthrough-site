@@ -23227,5 +23227,390 @@ export const approvedResourceArticles: ResourceArticle[] = [
       "editorial-0ad92b04c3d40b"
     ],
     "takeaway": "Two popular methods promise to help you get more done: habit stacking, which attaches a new behavior to an existing routine, and time blocking, which reserves calendar space for focused work. They are often presented as rivals, but they solve different problems. Habit stacking builds repetition for small behaviors; time blocking protects attention for work that needs depth. Choosing the wrong one for the wrong task is why so many systems fail after a week. This guide shows where each belongs and how to combine them."
+  },
+  {
+    "title": "The Two-List Method: Separate Commitments From Ideas",
+    "seoTitle": "Two-List Method: Commitments vs. Ideas",
+    "slug": "two-list-method-separate-commitments-from-ideas",
+    "publishDate": "2026-12-24",
+    "publishAt": "2026-12-24T09:00:00-05:00",
+    "category": "Productivity",
+    "image": "/images/two-list-method-separate-commitments-from-ideas-original.svg",
+    "imageAlt": "Two-column diagram separating a commitments list with due dates from an ideas list reviewed weekly, with a bar chart of finish rates.",
+    "excerpt": "Most overwhelm is a mixing problem. A two-list method separates commitments from ideas so your week has room to finish what you started.",
+    "keywords": [
+      "commitments vs ideas"
+    ],
+    "sections": [
+      {
+        "heading": "Start here",
+        "body": [
+          {
+            "text": "Overwhelm usually is not a shortage of time; it is a mixing problem. Commitments that other people are counting on sit in the same list as ideas you are merely curious about, and the two compete for the same hours. The two-list method fixes this with one rule: commitments and ideas never live on the same page. Once they are separated, you can protect the finished work and give the ideas the deliberate space they deserve.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "At a glance: which list does it belong on?",
+        "body": [
+          {
+            "text": "Run each item through the test before it reaches your calendar.",
+            "sourceIds": []
+          },
+          {
+            "text": "This mirrors the discipline of a weekly reset that converts a messy list into one next action, and the bottleneck thinking in the constraint check, where the goal is to find the single limiting point rather than to move everything at once.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Why mixing the lists feels productive",
+        "body": [
+          {
+            "text": "An idea is exciting and a commitment is often routine, so the idea tends to get the fresh energy while the commitment gets the leftovers. That pattern feels productive because starting is rewarding, but it leaves a trail of half-finished promises, which is where the stress actually comes from. Separating the lists removes the competition. Commitments are no longer compared against shiny new ideas, and ideas are no longer buried under an obligation to justify themselves today.",
+            "sourceIds": []
+          },
+          {
+            "text": "The two-list method also changes how you say no. When a new request arrives, it is not competing against a vague sense of being busy; it is competing against the commitments list, which is visibly full. That makes the decision about capacity concrete rather than emotional.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Build the commitments list",
+        "body": [
+          {
+            "text": "Open your calendar, your sent messages, and your task list, and write down every item where another person is expecting something from you by a date. That is the commitments list. For each line, add the date it is due and the evidence that would show it is done. If a commitment has no date or no finish line, it is not really a commitment yet; either give it both or move it to the ideas list.",
+            "sourceIds": []
+          },
+          {
+            "text": "Keep the commitments list short enough to fit on one page. If it does not fit, that is information: you have accepted more than you can carry, and the honest response is to renegotiate a date or drop an item rather than to compress everything and finish nothing.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Build the ideas list",
+        "body": [
+          {
+            "text": "The ideas list is where curiosity lives without pressure. Every idea that is not a current commitment goes here, in one place, so it is not lost and not urgent. The only rule is that ideas get reviewed on a schedule, not on a whim. Pick one review point each week, look at the ideas list, and promote at most one idea into a small test. Most ideas should stay parked; the list exists to protect the few that are worth turning into work.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "The next 20 minutes",
+        "body": [
+          {
+            "text": "1. Write every obligation you can name on one page and add a due date to each. 2. Move anything without a date or a finish line to the ideas page. 3. Pick the single most overdue commitment and break it into steps. 4. Choose one idea and write the smallest test that would teach you something. 5. Set the weekly idea-review time and leave it on the calendar.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Decide by evidence, not by mood",
+        "body": [
+          {
+            "text": "The method is quieter than it looks. It does not make ideas less valuable; it makes the cost of switching visible. When you are tempted to pull an idea into the week, the test is simple: does the commitments list have room, and is the idea now a small test rather than a daydream? If both answers are yes, promote it. If not, write it down and keep moving. Over a month, the finish rate matters more than the number of starts, and a small number of finished commitments compounds into trust and momentum.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Handling the items that fit neither list",
+        "body": [
+          {
+            "text": "Some items fit neither the commitments list nor the ideas list: the request you have not answered, the chore with no owner, the decision you keep postponing. These belong on a short \"decide\" list, and the rule is that each one gets a decision today rather than a place to live. A request becomes a yes on the commitments list or a no with a reason; a chore gets a routine or a cancellation; a postponed decision gets a deadline and the evidence it needs. The decide list should never grow, because anything that stays on it has simply been renamed as procrastination.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Making the review habit stick",
+        "body": [
+          {
+            "text": "The two-list method only works if the lists are actually reviewed, so put the review where it will happen. A ten-minute look at the commitments list each morning and a single weekly slot for the ideas list is usually enough. Attach the review to a habit you already have, such as the first coffee of the day or the end of the last meeting, so it does not depend on remembering. Over a month, the finish rate of your commitments is the honest measure of whether the method is working, and it is a far better guide than how busy the week felt.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Protecting the lists from overload",
+        "body": [
+          {
+            "text": "Both lists can be overrun if you are careless. The commitments list fills because saying yes feels generous, and the ideas list fills because capturing is easy and deciding is hard. Cap them. Keep the commitments list short enough to fit on one page, and keep the ideas list to a fixed review window rather than an ever-growing archive. When a list hits its cap, that is a decision point, not a failure: something must be finished, dropped, or renegotiated before a new item joins. A capped list is honest about capacity in a way that an open one never is.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Using the lists together over time",
+        "body": [
+          {
+            "text": "The two lists are not rivals; they feed each other. A commitment that finishes well often seeds a genuinely good idea, and an idea that passes its small test graduates onto the commitments list with a real next step. Reviewing them on the same weekly rhythm lets you see which ideas are earning their way in and which commitments are earning their place out. Over a few months, the pattern is clear: the business moves forward on finished commitments and a small number of tested ideas, not on a long list of good intentions.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Sources",
+        "body": [
+          {
+            "text": "- American Psychological Association: Stress and decision making - Center for Disease Control and Prevention: Workplace health and productivity - U.S. Small Business Administration: Time management for small business",
+            "sourceIds": [
+              "editorial-14234d1bfa583d",
+              "editorial-b956055d56c6e1",
+              "editorial-3e2a8d9350c3db"
+            ]
+          },
+          {
+            "text": "Educational note: this article is general productivity guidance, not clinical advice. If persistent overwhelm is affecting your health, talk with a qualified professional.",
+            "sourceIds": []
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "At a glance: which list does it belong on?",
+      "columns": [
+        "Item",
+        "Test question",
+        "Which list",
+        "What you do with it"
+      ],
+      "rows": [
+        [
+          "A promise to a client or teammate",
+          "Did someone else's plan assume this would happen?",
+          "Commitments",
+          "Schedule it and finish it"
+        ],
+        [
+          "A task with a deadline you accepted",
+          "Would a missed date break trust?",
+          "Commitments",
+          "Break it into steps with dates"
+        ],
+        [
+          "A new idea you like",
+          "Could it wait a month without harm?",
+          "Ideas",
+          "Park it and review on a set day"
+        ],
+        [
+          "A request you have not answered",
+          "Have you said yes out loud?",
+          "Neither yet",
+          "Decide yes or no today"
+        ],
+        [
+          "A recurring chore",
+          "Does it repeat without a finish line?",
+          "Commitments (a system)",
+          "Give it a routine, not a reminder"
+        ]
+      ]
+    },
+    "sourceIds": [
+      "editorial-14234d1bfa583d",
+      "editorial-b956055d56c6e1",
+      "editorial-3e2a8d9350c3db"
+    ],
+    "takeaway": "Overwhelm usually is not a shortage of time; it is a mixing problem. Commitments that other people are counting on sit in the same list as ideas you are merely curious about, and the two compete for the same hours. The two-list method fixes this with one rule: commitments and ideas never live on the same page. Once they are separated, you can protect the finished work and give the ideas the deliberate space they deserve."
+  },
+  {
+    "title": "Monthly Review: Turn a Month of Notes Into One System Change",
+    "seoTitle": "Monthly Review: One System Change at a Time",
+    "slug": "monthly-review-turn-a-month-of-notes-into-one-system-change",
+    "publishDate": "2026-12-24",
+    "publishAt": "2026-12-24T09:00:00-05:00",
+    "category": "Productivity",
+    "image": "/images/monthly-review-turn-a-month-of-notes-into-one-system-change-original.svg",
+    "imageAlt": "Monthly-review diagram moving from a pile of notes to one system change and a test signal, with a bar chart of repeated frictions.",
+    "excerpt": "A monthly review that ends with ten ideas changes nothing. Learn how to read a month of notes, pick one system change, and make it stick before the next review.",
+    "keywords": [
+      "monthly review system change"
+    ],
+    "sections": [
+      {
+        "heading": "Start here",
+        "body": [
+          {
+            "text": "A monthly review is easy to turn into a longer to-do list and hard to turn into a better system. The useful version does one thing: it reads the month you actually had and commits to a single system change, with a way to tell next month whether it worked. Ten improvements at once almost never survive; one change, chosen from evidence and made small, usually does.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "At a glance: from notes to one change",
+        "body": [
+          {
+            "text": "Move through these four steps in order.",
+            "sourceIds": []
+          },
+          {
+            "text": "This is the same discipline as a weekly reset that turns a mess of notes into one action, scaled up to a month, and it shares the bottleneck focus of the constraint check.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Gather the real evidence",
+        "body": [
+          {
+            "text": "Pull the month together before you judge it: your task notes, the decisions you made, the messages that took the most time, and the dates that slipped. The goal is an honest record, not a tidy one. If your information is scattered across tools, gather it in one place for the review and reconcile it there, because a review built on memory is a review of your mood rather than your month.",
+            "sourceIds": []
+          },
+          {
+            "text": "Include the small frictions. The recurring reschedule, the task that always gets pushed, the report that takes longer every time: these repeats are the raw material for a system change, and they are invisible if you only review the big wins.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Read for repeats, not highlights",
+        "body": [
+          {
+            "text": "Read the pile and mark every event that happened more than once. Repeats are the signal because a system change pays off only when the problem recurs. A one-off crisis is worth noting but not worth rebuilding your process around. Look for three kinds of repeat: work you keep redoing, decisions you keep remaking, and communication that keeps failing at the same point.",
+            "sourceIds": []
+          },
+          {
+            "text": "When you have the repeats, name three candidate patterns. Naming them plainly, without blame, makes the next step easier, because a named pattern is something you can design around rather than a feeling you carry for another month.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Choose one change and make it testable",
+        "body": [
+          {
+            "text": "Pick the pattern with the best ratio of pain to effort, and turn it into one change. Write the change as a small rule or routine: a checklist, a template, a scheduled block, or a default answer. Then write the signal that will tell you next month whether it worked, such as \"the reschedules drop\" or \"the report stops overrunning.\" A change without a signal becomes a habit you cannot evaluate.",
+            "sourceIds": []
+          },
+          {
+            "text": "Keep the change small enough to start this week. A reform that requires a new tool, a new hire, and a new calendar is not a monthly change; it is a project, and it belongs on a different page.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "The next 20 minutes",
+        "body": [
+          {
+            "text": "1. Gather the month's notes and dates into one place. 2. Mark every event that happened more than once. 3. Write three candidate patterns in plain words. 4. Choose one and write it as a small rule or routine. 5. Write the signal you will check at the next review.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Review the change, not the whole month",
+        "body": [
+          {
+            "text": "At next month's review, start by checking the signal for the change you made. If it worked, keep it and choose the next pattern. If it did not, adjust it once before moving on, because a change that failed the first time often only needs a smaller scope. The point of a monthly review is not to cover the whole month; it is to leave every month with one more system working in your favour. Over a year, twelve small, tested changes compound far beyond a single ambitious resolution.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Deciding what to leave alone",
+        "body": [
+          {
+            "text": "A useful monthly review also decides what not to change. Some frictions are the price of doing the work and are not worth a system to remove, and chasing every one of them spreads attention across a dozen half-changes. When you name three candidate patterns, mark the one that is actually a fixed cost of your work and leave it, so the change you choose gets your full attention. The discipline of leaving something alone is what keeps a single change small enough to implement and honest enough to test.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "A simple review template",
+        "body": [
+          {
+            "text": "Keep the template short enough to fill in fifteen minutes. One line for the month's clearest win, one line for the most repeated friction, three numbered candidate patterns, the one change you will make, and the signal you will check next month. Store it in the same place every month so the reviews form a record you can read back. When the reviews are consistent, patterns that repeat across months become obvious, and those multi-month patterns are usually the ones worth the largest change. A template is not bureaucracy; it is what turns a monthly habit into a visible trail of improvement.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Following through between reviews",
+        "body": [
+          {
+            "text": "The change only works if it is visible between reviews, so write it where the work happens: on the checklist, in the template, or on the calendar. Put a one-line reminder of the signal at the top of next month's review, so you cannot start the next review without first checking whether the last change worked. That single habit, checking the previous signal before choosing the next change, is what separates a review that compounds from one that simply repeats.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Turning a pattern into a rule",
+        "body": [
+          {
+            "text": "The step between naming a pattern and making a change is writing it as a rule you can follow without thinking. A rule is short and specific: \"list every commitment on one page each Monday\", \"send the status update before the review\", \"timebox the report to one hour\". A rule is better than a resolution because a resolution needs willpower each time while a rule runs on its own. Make the rule small enough to keep on a bad week, and attach it to a moment that already happens, so it does not depend on remembering to start. A change that runs on a cue survives far longer than one that runs on enthusiasm.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Keeping a year of reviews",
+        "body": [
+          {
+            "text": "Because reviews are short, they are easy to stack into a record. Keep the last few in one place and read back over them each quarter. Multi-month patterns become obvious this way, and they are usually the ones worth the largest change: the same friction appearing in three reviews is not noise, it is a system waiting to be built. Reading the year also shows what you already fixed, which is a quiet but real source of momentum. A year of small, tested changes is a far stronger foundation than a single ambitious resolution that faded by February.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Sources",
+        "body": [
+          {
+            "text": "- American Psychological Association: Habits and behaviour change - Harvard Business Review: How to build a habit of reflection - U.S. Small Business Administration: Manage your business",
+            "sourceIds": [
+              "editorial-b23940c02d69f4",
+              "editorial-8569836fca2b1a",
+              "editorial-3e2a8d9350c3db"
+            ]
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "At a glance: from notes to one change",
+      "columns": [
+        "Step",
+        "What you do",
+        "What you produce",
+        "Trap to avoid"
+      ],
+      "rows": [
+        [
+          "Gather",
+          "Collect the month's notes, messages, and dates",
+          "One pile of raw evidence",
+          "Relying on memory"
+        ],
+        [
+          "Read",
+          "Look for repeats, not highlights",
+          "Three candidate patterns",
+          "Chasing one-off events"
+        ],
+        [
+          "Choose",
+          "Pick the pattern worth fixing",
+          "One system change",
+          "Fixing everything at once"
+        ],
+        [
+          "Commit",
+          "Define the change and its test",
+          "A small change and a signal",
+          "A change too big to test"
+        ]
+      ]
+    },
+    "sourceIds": [
+      "editorial-b23940c02d69f4",
+      "editorial-8569836fca2b1a",
+      "editorial-3e2a8d9350c3db"
+    ],
+    "takeaway": "A monthly review is easy to turn into a longer to-do list and hard to turn into a better system. The useful version does one thing: it reads the month you actually had and commits to a single system change, with a way to tell next month whether it worked. Ten improvements at once almost never survive; one change, chosen from evidence and made small, usually does."
   }
 ];

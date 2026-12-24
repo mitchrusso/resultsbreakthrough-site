@@ -1,4 +1,8 @@
 export const articleSources = [
+  {"id": "editorial-8569836fca2b1a", "title": "Harvard Business Review: How to build a habit of reflection", "organization": "hbr.org", "url": "https://hbr.org/"},
+  {"id": "editorial-b23940c02d69f4", "title": "American Psychological Association: Habits and behaviour change", "organization": "www.apa.org", "url": "https://www.apa.org/topics/behavioral-health"},
+  {"id": "editorial-b956055d56c6e1", "title": "Center for Disease Control and Prevention: Workplace health and productivity", "organization": "www.cdc.gov", "url": "https://www.cdc.gov/workplace-health-promotion/"},
+  {"id": "editorial-14234d1bfa583d", "title": "American Psychological Association: Stress and decision making", "organization": "www.apa.org", "url": "https://www.apa.org/topics/stress"},
   {"id": "editorial-0ad92b04c3d40b", "title": "CDC guidance on healthy routines", "organization": "www.cdc.gov", "url": "https://www.cdc.gov/"},
   {"id": "editorial-a0738f93d333c9", "title": "Project Management Institute: portfolio and program management resources", "organization": "www.pmi.org", "url": "https://www.pmi.org/"},
   {"id": "editorial-07f374ee64fff1", "title": "U.S. Department of Education: using data to improve outcomes", "organization": "www.ed.gov", "url": "https://www.ed.gov/"},
